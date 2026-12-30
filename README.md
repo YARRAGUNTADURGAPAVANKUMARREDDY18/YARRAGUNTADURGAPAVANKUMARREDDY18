@@ -1,34 +1,62 @@
-# Hi, I'm Durga Pavan Kumar Reddy 👋
+# Yarragunta Durga Pavan Kumar Reddy
 
-### B.Tech CSE Student | Aspiring Software Engineer
+Computer Science Student | Aspiring Software Developer
 
-🎓 Student at VIT-AP University
+Welcome to my GitHub profile!
 
-## 👨‍💻 About Me
+I am a Computer Science student passionate about programming, software development, and problem-solving. I am continuously learning new technologies, strengthening my technical knowledge, and building projects to gain practical experience.
 
-- Completed Python in 1st semester.
-- Currently learning C and C++ in 2nd semester.
-- Interested in Software Development.
-- Aspiring Software Development Engineer (SDE).
+Technical Skills
 
-## 🛠️ Technical Skills
+Programming Languages
 
-- Python — Completed coursework
-- C — Currently Learning
-- C++ — Currently Learning
-- Git & GitHub — Learning
+- Python
+- C
+- C++ (Learning)
 
-## 🎯 Goals
+Computer Science Fundamentals
 
-- Build practical programming projects.
-- Improve problem-solving skills.
-- Learn Data Structures and Algorithms.
-- Contribute to open source.
-- Prepare for software internships.
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
 
-## 📫 Connect With Me
+Tools
 
-- GitHub: [My Profile](https://github.com/YARRAGUNTADURGAPAVANKUMARREDDY18)
+- Git
+- GitHub
+- Visual Studio Code
+
+Soft Skills
+
+- Problem Solving
+- Teamwork
+- Communication
+
+Projects
+
+- Student Management System: Developed a Python application to add, update, search, and delete student records.
+- Library Management System: Developed a Python application to manage books, issuing, and returns.
+- Expense Tracker: Developed a Python application to record and categorize daily expenses.
+
+Currently Learning
+
+- Data Structures and Algorithms using Python
+- Advanced Python Programming
+- C++ Programming
+- Software Development
+
+Career Interests
+
+- Software Development
+- Problem Solving
+- Open Source Contributions
+- Internship Opportunities
+
+Contact
+
+- Email: yarraguntapavanreddy18@gmail.com
 
 ---
-⭐ Learning | Building | Growing
+
+Always learning, building, and improving.
